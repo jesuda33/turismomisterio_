@@ -14,279 +14,752 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=VT323&display=swap" rel="stylesheet">
+
 </head>
 
 <body>
 
-    <nav>
-        <a href="index.html" data-i18n="navInicio">Inicio</a>
-        <a href="mitos.html" data-i18n="navMitos">Mitos y Leyendas</a>
-        <a href="ovnis.html" data-i18n="navOvnis">Ovnis</a>
-        <a href="lugares.html" data-i18n="navLugares">Lugares Misteriosos</a>
-        <a href="paranormal.html" data-i18n="navParanormal">Fenómenos Paranormales</a>
+    <!-- =====================================================
+         1. MENÚ DE NAVEGACIÓN
+    ====================================================== -->
 
-        <!-- Selector de idioma -->
-        <div class="selector-idioma">
-            <button id="btn-es" class="activo" onclick="cambiarIdioma('es')">ES</button>
-            <button id="btn-en" onclick="cambiarIdioma('en')">EN</button>
-        </div>
-    </nav>
+    <header>
 
+        <nav aria-label="Menú principal">
+
+            <!-- INICIO -->
+            <a href="index.html">
+
+                <svg class="icono-menu" viewBox="0 0 24 24"
+                     xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+
+                    <path d="M3 10.5L12 3l9 7.5"/>
+                    <path d="M5 10v11h14V10"/>
+                    <path d="M9 21v-7h6v7"/>
+
+                </svg>
+
+                <span data-i18n="navInicio">Inicio</span>
+
+            </a>
+
+
+            <!-- MITOS Y LEYENDAS -->
+            <a href="mitos.html">
+
+                <svg class="icono-menu" viewBox="0 0 24 24"
+                     xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+
+                    <path d="M12 7 C9 4 5 4 2.5 5.5 V19 C6 17.5 9.5 18 12 20"/>
+                    <path d="M12 7 C15 4 19 4 21.5 5.5 V19 C18 17.5 14.5 18 12 20"/>
+                    <path d="M12 7V20"/>
+
+                </svg>
+
+                <span data-i18n="navMitos">Mitos y Leyendas</span>
+
+            </a>
+
+
+            <!-- OVNIS -->
+            <a href="ovnis.html">
+
+                <svg class="icono-menu" viewBox="0 0 24 24"
+                     xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+
+                    <path d="M7 12 C7.5 7 10 5 12 5 S16.5 7 17 12"/>
+                    <path d="M3 13 C3 11 8 10 12 10 S21 11 21 13 C21 15 16 17 12 17 S3 15 3 13Z"/>
+                    <path d="M7 18L5 20"/>
+                    <path d="M12 18V21"/>
+                    <path d="M17 18L19 20"/>
+
+                </svg>
+
+                <span data-i18n="navOvnis">Ovnis</span>
+
+            </a>
+
+
+            <!-- LUGARES MISTERIOSOS -->
+            <a href="lugares.html">
+
+                <svg class="icono-menu" viewBox="0 0 24 24"
+                     xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+
+                    <path d="M3 11L12 3L21 11"/>
+                    <path d="M5 10V21H19V10"/>
+                    <path d="M9 21V14H15V21"/>
+
+                </svg>
+
+                <span data-i18n="navLugares">Lugares Misteriosos</span>
+
+            </a>
+
+
+            <!-- FENÓMENOS PARANORMALES -->
+            <a href="paranormal.html">
+
+                <svg class="icono-menu" viewBox="0 0 24 24"
+                     xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+
+                    <path d="M2 12 C4.5 7.5 8 5 12 5 S19.5 7.5 22 12 C19.5 16.5 16 19 12 19 S4.5 16.5 2 12Z"/>
+                    <circle cx="12" cy="12" r="3.5"/>
+                    <circle cx="12" cy="12" r="1"/>
+
+                </svg>
+
+                <span data-i18n="navParanormal">Fenómenos Paranormales</span>
+
+            </a>
+
+
+            <!-- SELECTOR DE IDIOMA -->
+            <div class="selector-idioma"
+                 role="group"
+                 aria-label="Seleccionar idioma">
+
+                <button
+                    type="button"
+                    id="btn-es"
+                    class="activo"
+                    aria-label="Español"
+                    aria-pressed="true">
+
+                    ES
+
+                </button>
+
+                <button
+                    type="button"
+                    id="btn-en"
+                    aria-label="English"
+                    aria-pressed="false">
+
+                    EN
+
+                </button>
+
+            </div>
+
+        </nav>
+
+    </header>
+
+
+    <!-- =====================================================
+         2. CONTENIDO PRINCIPAL
+    ====================================================== -->
 
     <main>
 
-        <h1 data-i18n="tituloPrincipal">Mitos y Leyendas</h1>
 
+        <!-- PRESENTACIÓN DE LA CATEGORÍA -->
+        <section class="inicio">
 
-        <!-- Primera subsección: Casos documentados -->
+            <img
+                src="img/logo_3.svg"
+                alt="Logo de Archivos Misteriosos"
+                class="logo-principal"
+            >
 
-        <section>
+            <h1 data-i18n="tituloPrincipal">
+                MITOS Y LEYENDAS
+            </h1>
 
-            <h2 data-i18n="casosDocumentados">Casos documentados</h2>
+            <p data-i18n="descripcionInicio">
 
-            <article>
+                Descubre las historias, mitos y leyendas que forman parte
+                de la tradición popular del departamento del Atlántico.
+                Explora relatos transmitidos de generación en generación,
+                conoce personajes misteriosos, criaturas fantásticas y
+                acontecimientos sobrenaturales que alimentan el folclore
+                y mantienen vivos los enigmas de nuestra cultura.
 
-                <h3>La Novia de Puerto Colombia</h3>
-
-                <p data-i18n="descripcionNovia">
-                    Una leyenda relacionada con una misteriosa aparición
-                    en Puerto Colombia.
-                </p>
-
-                <a href="experiencia_1.html" data-i18n="verExperiencia">
-                    Ver experiencia
-                </a>
-
-            </article>
-
-
-            <article>
-
-                <h3>Castillo de la Alborada</h3>
-
-                <p data-i18n="ubicacionCastillo">
-                    Barranquilla, Atlántico.
-                </p>
-
-                <a href="experiencia_2.html" data-i18n="verExperiencia">
-                    Ver experiencia
-                </a>
-
-            </article>
-
-
-            <article>
-
-                <h3>Túneles en Barranquilla</h3>
-
-                <p data-i18n="ubicacionTuneles">
-                    Túneles del centro histórico, Barranquilla, Atlántico.
-                </p>
-
-                <a href="experiencia_3.html" data-i18n="verExperiencia">
-                    Ver experiencia
-                </a>
-
-            </article>
+            </p>
 
         </section>
 
 
-        <!-- Segunda subsección: Historias de personas -->
 
-        <section>
+        <!-- =================================================
+             3. CASOS DOCUMENTADOS
+        ================================================== -->
 
-            <h2 data-i18n="historiasPersonas">Historias de personas</h2>
+        <section class="seccion-experiencias">
 
-            <article>
-
-                <h3>Historias de Barrio Abajo</h3>
-
-                <p data-i18n="ubicacionBarrio">
-                    Barrio Abajo, Barranquilla, Atlántico.
-                </p>
-
-                <a href="experiencia_4.html" data-i18n="verExperiencia">
-                    Ver experiencia
-                </a>
-
-            </article>
+            <h2 data-i18n="casosDocumentados">
+                Casos documentados
+            </h2>
 
 
-            <article>
-
-                <h3>El relato de la noche en Malambo</h3>
-
-                <p data-i18n="ubicacionMalambo">
-                    Ciénaga de Malambo, Malambo, Atlántico.
-                </p>
-
-                <a href="experiencia_5.html" data-i18n="verExperiencia">
-                    Ver experiencia
-                </a>
-
-            </article>
+            <div class="contenedor-experiencias">
 
 
-            <article>
+                <!-- EXPERIENCIA 1 -->
+                <article class="tarjeta-experiencia">
 
-                <h3>Los secretos ancestrales de Tubará</h3>
+                    <img
+                        src="https://imagenes2.eltiempo.com/files/image_1200_535/uploads/2023/10/30/65404ac35a39c.jpeg"
+                        alt="Representación de la leyenda de la Novia de Puerto Colombia"
+                        class="imagen-experiencia"
+                        loading="lazy"
+                    >
 
-                <p data-i18n="ubicacionTubara">
-                    Territorio ancestral de Tubará, Tubará, Atlántico.
-                </p>
+                    <div class="contenido-tarjeta">
 
-                <a href="experiencia_6.html" data-i18n="verExperiencia">
-                    Ver experiencia
-                </a>
+                        <h3 data-i18n="tituloNovia">
+                            La Novia de Puerto Colombia
+                        </h3>
 
-            </article>
+                        <p data-i18n="descripcionNovia">
+                            Una leyenda relacionada con una misteriosa
+                            aparición en Puerto Colombia.
+                        </p>
+
+                        <a href="experiencia_1.html"
+                           data-i18n="verExperiencia">
+
+                            Ver experiencia
+
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+
+                <!-- EXPERIENCIA 2 -->
+                <article class="tarjeta-experiencia">
+
+                    <img
+                        src="img/castillo_1.webp"
+                        alt="Representación del Castillo de la Alborada"
+                        class="imagen-experiencia"
+                        loading="lazy"
+                    >
+
+                    <div class="contenido-tarjeta">
+
+                        <h3 data-i18n="tituloCastillo">
+                            Castillo de la Alborada
+                        </h3>
+
+                        <p data-i18n="ubicacionCastillo">
+                            Barranquilla, Atlántico.
+                        </p>
+
+                        <a href="experiencia_2.html"
+                           data-i18n="verExperiencia">
+
+                            Ver experiencia
+
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+
+                <!-- EXPERIENCIA 3 -->
+                <article class="tarjeta-experiencia">
+
+                    <img
+                        src="img/tunel.jpg"
+                        alt="Representación de túneles subterráneos"
+                        class="imagen-experiencia"
+                        loading="lazy"
+                    >
+
+                    <div class="contenido-tarjeta">
+
+                        <h3 data-i18n="tituloTuneles">
+                            Túneles en Barranquilla
+                        </h3>
+
+                        <p data-i18n="ubicacionTuneles">
+                            Túneles del centro histórico,
+                            Barranquilla, Atlántico.
+                        </p>
+
+                        <a href="experiencia_3.html"
+                           data-i18n="verExperiencia">
+
+                            Ver experiencia
+
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =================================================
+             4. HISTORIAS DE PERSONAS
+        ================================================== -->
+
+        <section class="seccion-experiencias">
+
+            <h2 data-i18n="historiasPersonas">
+                Historias de personas
+            </h2>
+
+
+            <div class="contenedor-experiencias">
+
+
+                <!-- EXPERIENCIA 4 -->
+                <article class="tarjeta-experiencia">
+
+                    <img
+                        src="img/barrio-abajo.jpeg"
+                        alt="Representación del Barrio Abajo de Barranquilla"
+                        class="imagen-experiencia"
+                        loading="lazy"
+                    >
+
+                    <div class="contenido-tarjeta">
+
+                        <h3 data-i18n="tituloBarrio">
+                            Historias de Barrio Abajo
+                        </h3>
+
+                        <p data-i18n="ubicacionBarrio">
+                            Barrio Abajo, Barranquilla, Atlántico.
+                        </p>
+
+                        <a href="experiencia_4.html"
+                           data-i18n="verExperiencia">
+
+                            Ver experiencia
+
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+
+                <!-- EXPERIENCIA 5 -->
+                <article class="tarjeta-experiencia">
+
+                    <img
+                        src="img/Malambo.png"
+                        alt="Paisaje de la Ciénaga de Malambo"
+                        class="imagen-experiencia"
+                        loading="lazy"
+                    >
+
+                    <div class="contenido-tarjeta">
+
+                        <h3 data-i18n="tituloMalambo">
+                            El relato de la noche en Malambo
+                        </h3>
+
+                        <p data-i18n="ubicacionMalambo">
+                            Ciénaga de Malambo, Malambo, Atlántico.
+                        </p>
+
+                        <a href="experiencia_5.html"
+                           data-i18n="verExperiencia">
+
+                            Ver experiencia
+
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+
+                <!-- EXPERIENCIA 6 -->
+                <article class="tarjeta-experiencia">
+
+                    <img
+                        src="img/tubara.jpeg"
+                        alt="Paisaje del territorio ancestral de Tubará"
+                        class="imagen-experiencia"
+                        loading="lazy"
+                    >
+
+                    <div class="contenido-tarjeta">
+
+                        <h3 data-i18n="tituloTubara">
+                            Los secretos ancestrales de Tubará
+                        </h3>
+
+                        <p data-i18n="ubicacionTubara">
+                            Territorio ancestral de Tubará,
+                            Tubará, Atlántico.
+                        </p>
+
+                        <a href="experiencia_6.html"
+                           data-i18n="verExperiencia">
+
+                            Ver experiencia
+
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+            </div>
 
         </section>
 
     </main>
 
 
-    <!-- ========================================
-         SISTEMA DE IDIOMAS
-    ======================================== -->
+
+    <!-- =====================================================
+         5. JAVASCRIPT GENERAL DEL SITIO
+    ====================================================== -->
+
+    <script src="script.js"></script>
+
+
+
+    <!-- =====================================================
+         6. SISTEMA DE IDIOMAS INTEGRADO
+    ====================================================== -->
 
     <script>
 
-        // Traducciones de la página
-        const traducciones = {
+    (() => {
+
+        "use strict";
+
+
+        // =================================================
+        // CONFIGURACIÓN
+        // =================================================
+
+        const CLAVE_IDIOMA = "idiomaArchivosMisteriosos";
+        const IDIOMA_PREDETERMINADO = "es";
+
+
+        // =================================================
+        // DICCIONARIO DE TRADUCCIONES
+        // =================================================
+
+        const traduccionesPagina = {
+
+            // =============================================
+            // ESPAÑOL
+            // =============================================
 
             es: {
-                tituloPagina: "Mitos y Leyendas | Archivos Misteriosos",
 
+                // NAVEGACIÓN
                 navInicio: "Inicio",
                 navMitos: "Mitos y Leyendas",
                 navOvnis: "Ovnis",
-                navLugares: "Lugares Misteriosos",
+                navLugares: "Lugares de misterio",
                 navParanormal: "Fenómenos Paranormales",
 
-                tituloPrincipal: "Mitos y Leyendas",
+                // PRESENTACIÓN
+                tituloPrincipal: "MITOS Y LEYENDAS",
 
+                descripcionInicio:
+                    "Descubre las historias, mitos y leyendas que forman parte de la tradición popular del departamento del Atlántico. Explora relatos transmitidos de generación en generación, conoce personajes misteriosos, criaturas fantásticas y acontecimientos sobrenaturales que alimentan el folclore y mantienen vivos los enigmas de nuestra cultura.",
+
+                // SECCIONES
                 casosDocumentados: "Casos documentados",
+                historiasPersonas: "Historias de personas",
+
+                // EXPERIENCIA 1
+                tituloNovia: "La Novia de Puerto Colombia",
 
                 descripcionNovia:
                     "Una leyenda relacionada con una misteriosa aparición en Puerto Colombia.",
 
+                // EXPERIENCIA 2
+                tituloCastillo: "Castillo de la Alborada",
+
                 ubicacionCastillo:
                     "Barranquilla, Atlántico.",
+
+                // EXPERIENCIA 3
+                tituloTuneles: "Túneles en Barranquilla",
 
                 ubicacionTuneles:
                     "Túneles del centro histórico, Barranquilla, Atlántico.",
 
-                historiasPersonas:
-                    "Historias de personas",
+                // EXPERIENCIA 4
+                tituloBarrio: "Historias de Barrio Abajo",
 
                 ubicacionBarrio:
                     "Barrio Abajo, Barranquilla, Atlántico.",
 
+                // EXPERIENCIA 5
+                tituloMalambo: "El relato de la noche en Malambo",
+
                 ubicacionMalambo:
                     "Ciénaga de Malambo, Malambo, Atlántico.",
+
+                // EXPERIENCIA 6
+                tituloTubara: "Los secretos ancestrales de Tubará",
 
                 ubicacionTubara:
                     "Territorio ancestral de Tubará, Tubará, Atlántico.",
 
-                verExperiencia:
-                    "Ver experiencia"
+                // BOTONES
+                verExperiencia: "Ver experiencia",
+
+                // TÍTULO DEL DOCUMENTO
+                tituloPagina:
+                    "Mitos y Leyendas | Archivos Misteriosos"
+
             },
 
 
-            en: {
-                tituloPagina: "Myths and Legends | Mysterious Archives",
+            // =============================================
+            // INGLÉS
+            // =============================================
 
+            en: {
+
+                // NAVIGATION
                 navInicio: "Home",
                 navMitos: "Myths and Legends",
                 navOvnis: "UFOs",
                 navLugares: "Mysterious Places",
                 navParanormal: "Paranormal Phenomena",
 
-                tituloPrincipal: "Myths and Legends",
+                // INTRODUCTION
+                tituloPrincipal: "MYTHS AND LEGENDS",
 
+                descripcionInicio:
+                    "Discover the myths, legends and stories that are part of the popular traditions of the department of Atlántico. Explore stories passed down through generations, meet mysterious characters and fantastic creatures, and learn about supernatural events that keep the enigmas of our culture alive.",
+
+                // SECTIONS
                 casosDocumentados: "Documented Cases",
+                historiasPersonas: "Personal Stories",
+
+                // EXPERIENCE 1
+                tituloNovia: "The Bride of Puerto Colombia",
 
                 descripcionNovia:
                     "A legend about a mysterious apparition in Puerto Colombia.",
 
+                // EXPERIENCE 2
+                tituloCastillo: "Alborada Castle",
+
                 ubicacionCastillo:
-                    "Barranquilla, Atlántico.",
+                    "Barranquilla, Atlántico, Colombia.",
+
+                // EXPERIENCE 3
+                tituloTuneles: "Tunnels in Barranquilla",
 
                 ubicacionTuneles:
-                    "Tunnels in the historic center of Barranquilla, Atlántico.",
+                    "Tunnels in the historic center of Barranquilla, Atlántico, Colombia.",
 
-                historiasPersonas:
-                    "Personal Stories",
+                // EXPERIENCE 4
+                tituloBarrio: "Stories from Barrio Abajo",
 
                 ubicacionBarrio:
-                    "Barrio Abajo, Barranquilla, Atlántico.",
+                    "Barrio Abajo, Barranquilla, Atlántico, Colombia.",
+
+                // EXPERIENCE 5
+                tituloMalambo: "The Night Story in Malambo",
 
                 ubicacionMalambo:
-                    "Malambo Lagoon, Malambo, Atlántico.",
+                    "Malambo Lagoon, Malambo, Atlántico, Colombia.",
+
+                // EXPERIENCE 6
+                tituloTubara: "The Ancestral Secrets of Tubará",
 
                 ubicacionTubara:
-                    "Ancestral territory of Tubará, Tubará, Atlántico.",
+                    "Ancestral territory of Tubará, Tubará, Atlántico, Colombia.",
 
-                verExperiencia:
-                    "View Experience"
+                // BUTTONS
+                verExperiencia: "View Experience",
+
+                // DOCUMENT TITLE
+                tituloPagina:
+                    "Myths and Legends | Mysterious Archives"
+
             }
 
         };
 
 
-        // Cambiar idioma
-        function cambiarIdioma(idioma) {
+        // =================================================
+        // FUNCIÓN PARA APLICAR LAS TRADUCCIONES
+        // =================================================
 
-            // Evitar idiomas no definidos
-            if (!traducciones[idioma]) return;
+        function aplicarIdioma(idioma) {
 
-            // Actualizar textos
+            // Validar idioma
+            if (!Object.prototype.hasOwnProperty.call(traduccionesPagina, idioma)) {
+                idioma = IDIOMA_PREDETERMINADO;
+            }
+
+            const diccionario = traduccionesPagina[idioma];
+
+
+            // Recorrer elementos traducibles
             document.querySelectorAll("[data-i18n]").forEach(elemento => {
 
                 const clave = elemento.getAttribute("data-i18n");
 
-                if (traducciones[idioma][clave]) {
-                    elemento.textContent = traducciones[idioma][clave];
+                if (Object.prototype.hasOwnProperty.call(diccionario, clave)) {
+
+                    elemento.textContent = diccionario[clave];
+
                 }
 
             });
 
-            // Actualizar título de la página
-            document.title = traducciones[idioma].tituloPagina;
+
+            // Actualizar título
+            document.title = diccionario.tituloPagina;
+
 
             // Actualizar idioma del documento
             document.documentElement.lang = idioma;
 
-            // Actualizar botones activos
-            document.getElementById("btn-es").classList.toggle(
-                "activo",
-                idioma === "es"
-            );
 
-            document.getElementById("btn-en").classList.toggle(
-                "activo",
-                idioma === "en"
-            );
+            // Actualizar botones
+            const botonES = document.getElementById("btn-es");
+            const botonEN = document.getElementById("btn-en");
 
-            // Guardar idioma seleccionado
-            localStorage.setItem("idiomaArchivosMisteriosos", idioma);
+
+            if (botonES) {
+
+                botonES.classList.toggle("activo", idioma === "es");
+
+                botonES.setAttribute(
+                    "aria-pressed",
+                    String(idioma === "es")
+                );
+
+            }
+
+
+            if (botonEN) {
+
+                botonEN.classList.toggle("activo", idioma === "en");
+
+                botonEN.setAttribute(
+                    "aria-pressed",
+                    String(idioma === "en")
+                );
+
+            }
+
+
+            // Guardar selección
+            try {
+
+                localStorage.setItem(CLAVE_IDIOMA, idioma);
+
+            } catch (error) {
+
+                console.warn(
+                    "No fue posible guardar el idioma seleccionado."
+                );
+
+            }
 
         }
 
 
-        // Recuperar idioma guardado o utilizar español
-        document.addEventListener("DOMContentLoaded", function () {
+        // =================================================
+        // RECUPERAR IDIOMA GUARDADO
+        // =================================================
 
-            const idiomaGuardado =
-                localStorage.getItem("idiomaArchivosMisteriosos") || "es";
+        function obtenerIdiomaGuardado() {
 
-            cambiarIdioma(idiomaGuardado);
+            try {
 
-        });
+                const idioma = localStorage.getItem(CLAVE_IDIOMA);
+
+                if (Object.prototype.hasOwnProperty.call(traduccionesPagina, idioma)) {
+                    return idioma;
+                }
+
+            } catch (error) {
+
+                console.warn(
+                    "No fue posible recuperar el idioma guardado."
+                );
+
+            }
+
+            return IDIOMA_PREDETERMINADO;
+
+        }
+
+
+        // =================================================
+        // INICIALIZAR SISTEMA
+        // =================================================
+
+        function iniciarSistemaIdiomas() {
+
+            const botonES = document.getElementById("btn-es");
+            const botonEN = document.getElementById("btn-en");
+
+
+            // Comprobar existencia de botones
+            if (!botonES || !botonEN) {
+
+                console.error(
+                    "No se encontraron los botones del selector de idioma."
+                );
+
+                return;
+
+            }
+
+
+            // Evento español
+            botonES.addEventListener("click", () => {
+
+                aplicarIdioma("es");
+
+            });
+
+
+            // Evento inglés
+            botonEN.addEventListener("click", () => {
+
+                aplicarIdioma("en");
+
+            });
+
+
+            // Aplicar idioma guardado
+            aplicarIdioma(obtenerIdiomaGuardado());
+
+
+        }
+
+
+        // =================================================
+        // EJECUTAR SISTEMA
+        // =================================================
+
+        iniciarSistemaIdiomas();
+
+
+    })();
 
     </script>
+
 
 </body>
 </html>

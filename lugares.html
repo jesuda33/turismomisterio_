@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="es">
 
@@ -19,278 +18,725 @@
 
 <body>
 
-    <header>
-        <nav>
-            <a href="index.html" data-i18n="navInicio">Inicio</a>
-            <a href="mitos.html" data-i18n="navMitos">Mitos y Leyendas</a>
-            <a href="ovnis.html" data-i18n="navOvnis">Ovnis</a>
-            <a href="lugares.html" data-i18n="navLugares">Lugares Misteriosos</a>
-            <a href="paranormal.html" data-i18n="navParanormal">Fenómenos Paranormales</a>
+    <!-- =====================================================
+         1. MENÚ DE NAVEGACIÓN
+    ====================================================== -->
 
-            <!-- Selector de idioma -->
-            <div class="selector-idioma">
-                <button id="btn-es" class="activo" onclick="cambiarIdioma('es')">ES</button>
-                <button id="btn-en" onclick="cambiarIdioma('en')">EN</button>
+    <header>
+
+        <nav aria-label="Menú principal">
+
+            <!-- INICIO -->
+            <a href="index.html">
+
+                <svg class="icono-menu" viewBox="0 0 24 24"
+                     xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+
+                    <path d="M3 10.5L12 3l9 7.5"/>
+                    <path d="M5 10v11h14V10"/>
+                    <path d="M9 21v-7h6v7"/>
+
+                </svg>
+
+                <span data-i18n="navInicio">Inicio</span>
+
+            </a>
+
+
+            <!-- MITOS Y LEYENDAS -->
+            <a href="mitos.html">
+
+                <svg class="icono-menu" viewBox="0 0 24 24"
+                     xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+
+                    <path d="M12 7 C9 4 5 4 2.5 5.5 V19 C6 17.5 9.5 18 12 20"/>
+                    <path d="M12 7 C15 4 19 4 21.5 5.5 V19 C18 17.5 14.5 18 12 20"/>
+                    <path d="M12 7V20"/>
+
+                </svg>
+
+                <span data-i18n="navMitos">Mitos y Leyendas</span>
+
+            </a>
+
+
+            <!-- OVNIS -->
+            <a href="ovnis.html">
+
+                <svg class="icono-menu" viewBox="0 0 24 24"
+                     xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+
+                    <path d="M7 12 C7.5 7 10 5 12 5 S16.5 7 17 12"/>
+                    <path d="M3 13 C3 11 8 10 12 10 S21 11 21 13 C21 15 16 17 12 17 S3 15 3 13Z"/>
+                    <path d="M7 18L5 20"/>
+                    <path d="M12 18V21"/>
+                    <path d="M17 18L19 20"/>
+
+                </svg>
+
+                <span data-i18n="navOvnis">Ovnis</span>
+
+            </a>
+
+
+            <!-- LUGARES MISTERIOSOS -->
+            <a href="lugares.html">
+
+                <svg class="icono-menu" viewBox="0 0 24 24"
+                     xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+
+                    <path d="M3 11L12 3L21 11"/>
+                    <path d="M5 10V21H19V10"/>
+                    <path d="M9 21V14H15V21"/>
+
+                </svg>
+
+                <span data-i18n="navLugares">Lugares Misteriosos</span>
+
+            </a>
+
+
+            <!-- FENÓMENOS PARANORMALES -->
+            <a href="paranormal.html">
+
+                <svg class="icono-menu" viewBox="0 0 24 24"
+                     xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+
+                    <path d="M2 12 C4.5 7.5 8 5 12 5 S19.5 7.5 22 12 C19.5 16.5 16 19 12 19 S4.5 16.5 2 12Z"/>
+                    <circle cx="12" cy="12" r="3.5"/>
+                    <circle cx="12" cy="12" r="1"/>
+
+                </svg>
+
+                <span data-i18n="navParanormal">Fenómenos Paranormales</span>
+
+            </a>
+
+
+            <!-- SELECTOR DE IDIOMA -->
+            <div class="selector-idioma"
+                 role="group"
+                 aria-label="Seleccionar idioma">
+
+                <button
+                    type="button"
+                    id="btn-es"
+                    class="activo"
+                    aria-label="Español"
+                    aria-pressed="true">
+
+                    ES
+
+                </button>
+
+                <button
+                    type="button"
+                    id="btn-en"
+                    aria-label="English"
+                    aria-pressed="false">
+
+                    EN
+
+                </button>
+
             </div>
+
         </nav>
+
     </header>
+
+
+    <!-- =====================================================
+         2. CONTENIDO PRINCIPAL
+    ====================================================== -->
 
     <main>
 
-        <h1 data-i18n="tituloPrincipal">Lugares misteriosos</h1>
 
-        <!-- Primera subsección: Casos documentados -->
+        <!-- PRESENTACIÓN DE LA CATEGORÍA -->
+        <section class="inicio">
 
-        <section>
+            <img
+                src="img/logo_4.svg"
+                alt="Logo de Archivos Misteriosos"
+                class="logo-principal"
+            >
 
-            <h2 data-i18n="casosDocumentados">Casos documentados</h2>
+            <h1 data-i18n="tituloPrincipal">
+                LUGARES DE MISTERIO
+            </h1>
 
-            <article>
-
-                <!-- Experiencia 1 -->
-                <h3>Cementerio Universal</h3>
-
-                <p data-i18n="ubicacionUniversal">
-                    Barranquilla, Atlántico.
-                </p>
-
-                <a href="experiencia_13.html" data-i18n="verExperiencia">
-                    Ver experiencia
-                </a>
-
-            </article>
-
-
-            <article>
-
-                <!-- Experiencia 2 -->
-                <h3>Cementerio Calancala</h3>
-
-                <p data-i18n="ubicacionCalancala">
-                    Barranquilla, Atlántico.
-                </p>
-
-                <a href="experiencia_14.html" data-i18n="verExperiencia">
-                    Ver experiencia
-                </a>
-
-            </article>
-
-
-            <article>
-
-                <!-- Experiencia 3 -->
-                <h3>Hospital de Barranquilla</h3>
-
-                <p data-i18n="ubicacionHospital">
-                    Antiguo Hospital de Barranquilla, Barranquilla, Atlántico.
-                </p>
-
-                <a href="experiencia_15.html" data-i18n="verExperiencia">
-                    Ver experiencia
-                </a>
-
-            </article>
+            <p data-i18n="descripcionInicio">
+                Explora lugares del departamento del Atlántico que guardan
+                historias inquietantes, acontecimientos inexplicables y
+                relatos que han despertado la curiosidad de sus habitantes.
+                Descubre los misterios que rodean estos escenarios y conoce
+                las historias que permanecen ocultas entre sus muros,
+                pasillos y recuerdos.
+            </p>
 
         </section>
 
 
-        <!-- Segunda subsección: Historias de personas -->
 
-        <section>
+        <!-- =================================================
+             3. CASOS DOCUMENTADOS
+        ================================================== -->
 
-            <h2 data-i18n="historiasPersonas">Historias de personas</h2>
+        <section class="seccion-experiencias">
 
-            <article>
-
-                <!-- Experiencia 4 -->
-                <h3>Los muertos de la Universidad Libre</h3>
-
-                <p data-i18n="ubicacionUniversidad">
-                    Universidad Libre, Barranquilla, Atlántico.
-                </p>
-
-                <a href="experiencia_16.html" data-i18n="verExperiencia">
-                    Ver experiencia
-                </a>
-
-            </article>
+            <h2 data-i18n="casosDocumentados">
+                Casos documentados
+            </h2>
 
 
-            <article>
-
-                <!-- Experiencia 5 -->
-                <h3>Hotel El Prado</h3>
-
-                <p data-i18n="ubicacionHotel">
-                    Barranquilla, Atlántico.
-                </p>
-
-                <a href="experiencia_17.html" data-i18n="verExperiencia">
-                    Ver experiencia
-                </a>
-
-            </article>
+            <div class="contenedor-experiencias">
 
 
-            <article>
+                <!-- EXPERIENCIA 13 -->
+                <article class="tarjeta-experiencia">
 
-                <!-- Experiencia 6 -->
-                <h3>El Seguro Social antiguo</h3>
+                    <img
+                        src="img/cementerio_1.jpg"
+                        alt="Vista del Cementerio Universal de Barranquilla"
+                        class="imagen-experiencia"
+                        loading="lazy"
+                    >
 
-                <p data-i18n="ubicacionSeguro">
-                    Antiguo Seguro Social, Barranquilla, Atlántico.
-                </p>
+                    <div class="contenido-tarjeta">
 
-                <a href="experiencia_18.html" data-i18n="verExperiencia">
-                    Ver experiencia
-                </a>
+                        <h3 data-i18n="tituloUniversal">
+                            Cementerio Universal
+                        </h3>
 
-            </article>
+                        <p data-i18n="ubicacionUniversal">
+                            Barranquilla, Atlántico.
+                        </p>
+
+                        <a href="experiencia_13.html"
+                           data-i18n="verExperiencia">
+
+                            Ver experiencia
+
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+
+                <!-- EXPERIENCIA 14 -->
+                <article class="tarjeta-experiencia">
+
+                    <img
+                        src="img/calancala.jpg"
+                        alt="Cementerio Calancala de Barranquilla"
+                        class="imagen-experiencia"
+                        loading="lazy"
+                    >
+
+                    <div class="contenido-tarjeta">
+
+                        <h3 data-i18n="tituloCalancala">
+                            Cementerio Calancala
+                        </h3>
+
+                        <p data-i18n="ubicacionCalancala">
+                            Barranquilla, Atlántico.
+                        </p>
+
+                        <a href="experiencia_14.html"
+                           data-i18n="verExperiencia">
+
+                            Ver experiencia
+
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+
+                <!-- EXPERIENCIA 15 -->
+                <article class="tarjeta-experiencia">
+
+                    <img
+                        src="img/hospital_b.jpg"
+                        alt="Antiguo Hospital de Barranquilla"
+                        class="imagen-experiencia"
+                        loading="lazy"
+                    >
+
+                    <div class="contenido-tarjeta">
+
+                        <h3 data-i18n="tituloHospital">
+                            Hospital de Barranquilla
+                        </h3>
+
+                        <p data-i18n="ubicacionHospital">
+                            Antiguo Hospital de Barranquilla,
+                            Barranquilla, Atlántico.
+                        </p>
+
+                        <a href="experiencia_15.html"
+                           data-i18n="verExperiencia">
+
+                            Ver experiencia
+
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =================================================
+             4. HISTORIAS DE PERSONAS
+        ================================================== -->
+
+        <section class="seccion-experiencias">
+
+            <h2 data-i18n="historiasPersonas">
+                Historias de personas
+            </h2>
+
+
+            <div class="contenedor-experiencias">
+
+
+                <!-- EXPERIENCIA 16 -->
+                <article class="tarjeta-experiencia">
+
+                    <img
+                        src="img/unilibre.jpg"
+                        alt="Edificación de la Universidad Libre en Barranquilla"
+                        class="imagen-experiencia"
+                        loading="lazy"
+                    >
+
+                    <div class="contenido-tarjeta">
+
+                        <h3 data-i18n="tituloUniversidad">
+                            Los muertos de la Universidad Libre
+                        </h3>
+
+                        <p data-i18n="ubicacionUniversidad">
+                            Universidad Libre, Barranquilla, Atlántico.
+                        </p>
+
+                        <a href="experiencia_16.html"
+                           data-i18n="verExperiencia">
+
+                            Ver experiencia
+
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+
+                <!-- EXPERIENCIA 17 -->
+                <article class="tarjeta-experiencia">
+
+                    <img
+                        src="img/elprado.jpg"
+                        alt="Fachada del Hotel El Prado de Barranquilla"
+                        class="imagen-experiencia"
+                        loading="lazy"
+                    >
+
+                    <div class="contenido-tarjeta">
+
+                        <h3 data-i18n="tituloHotel">
+                            Hotel El Prado
+                        </h3>
+
+                        <p data-i18n="ubicacionHotel">
+                            Barranquilla, Atlántico.
+                        </p>
+
+                        <a href="experiencia_17.html"
+                           data-i18n="verExperiencia">
+
+                            Ver experiencia
+
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+
+                <!-- EXPERIENCIA 18 -->
+                <article class="tarjeta-experiencia">
+
+                    <img
+                        src="img/segurosocial.jpg"
+                        alt="Antigua edificación del Seguro Social en Barranquilla"
+                        class="imagen-experiencia"
+                        loading="lazy"
+                    >
+
+                    <div class="contenido-tarjeta">
+
+                        <h3 data-i18n="tituloSeguro">
+                            El Seguro Social antiguo
+                        </h3>
+
+                        <p data-i18n="ubicacionSeguro">
+                            Antiguo Seguro Social, Barranquilla, Atlántico.
+                        </p>
+
+                        <a href="experiencia_18.html"
+                           data-i18n="verExperiencia">
+
+                            Ver experiencia
+
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+            </div>
 
         </section>
 
     </main>
 
 
-    <!-- ========================================
-         SISTEMA DE IDIOMAS
-    ======================================== -->
+
+    <!-- =====================================================
+         5. JAVASCRIPT GENERAL DEL SITIO
+    ====================================================== -->
+
+    <script src="script.js"></script>
+
+
+
+    <!-- =====================================================
+         6. SISTEMA DE IDIOMAS INTEGRADO
+    ====================================================== -->
 
     <script>
 
-        // Traducciones de la página
-        const traducciones = {
+    (() => {
+
+        "use strict";
+
+
+        // =================================================
+        // CONFIGURACIÓN
+        // =================================================
+
+        const CLAVE_IDIOMA = "idiomaArchivosMisteriosos";
+        const IDIOMA_PREDETERMINADO = "es";
+
+
+        // =================================================
+        // DICCIONARIO DE TRADUCCIONES
+        // =================================================
+
+        const traduccionesPagina = {
+
+            // =============================================
+            // ESPAÑOL
+            // =============================================
 
             es: {
-                tituloPagina: "Lugares Misteriosos | Archivos Misteriosos",
 
+                // NAVEGACIÓN
                 navInicio: "Inicio",
                 navMitos: "Mitos y Leyendas",
                 navOvnis: "Ovnis",
-                navLugares: "Lugares Misteriosos",
+                navLugares: "Lugares de misterio",
                 navParanormal: "Fenómenos Paranormales",
 
-                tituloPrincipal: "Lugares misteriosos",
+                // PRESENTACIÓN
+                tituloPrincipal: "LUGARES DE MISTERIO",
 
+                descripcionInicio:
+                    "Explora lugares del departamento del Atlántico que guardan historias inquietantes, acontecimientos inexplicables y relatos que han despertado la curiosidad de sus habitantes. Descubre los misterios que rodean estos escenarios y conoce las historias que permanecen ocultas entre sus muros, pasillos y recuerdos.",
+
+                // SECCIONES
                 casosDocumentados: "Casos documentados",
-
                 historiasPersonas: "Historias de personas",
 
-                ubicacionUniversal:
-                    "Barranquilla, Atlántico.",
+                // EXPERIENCIA 13
+                tituloUniversal: "Cementerio Universal",
+                ubicacionUniversal: "Barranquilla, Atlántico.",
 
-                ubicacionCalancala:
-                    "Barranquilla, Atlántico.",
+                // EXPERIENCIA 14
+                tituloCalancala: "Cementerio Calancala",
+                ubicacionCalancala: "Barranquilla, Atlántico.",
 
+                // EXPERIENCIA 15
+                tituloHospital: "Hospital de Barranquilla",
                 ubicacionHospital:
                     "Antiguo Hospital de Barranquilla, Barranquilla, Atlántico.",
 
+                // EXPERIENCIA 16
+                tituloUniversidad: "Los muertos de la Universidad Libre",
                 ubicacionUniversidad:
                     "Universidad Libre, Barranquilla, Atlántico.",
 
-                ubicacionHotel:
-                    "Barranquilla, Atlántico.",
+                // EXPERIENCIA 17
+                tituloHotel: "Hotel El Prado",
+                ubicacionHotel: "Barranquilla, Atlántico.",
 
+                // EXPERIENCIA 18
+                tituloSeguro: "El Seguro Social antiguo",
                 ubicacionSeguro:
                     "Antiguo Seguro Social, Barranquilla, Atlántico.",
 
-                verExperiencia:
-                    "Ver experiencia"
+                // BOTONES
+                verExperiencia: "Ver experiencia",
+
+                // TÍTULO DEL DOCUMENTO
+                tituloPagina:
+                    "Lugares Misteriosos | Archivos Misteriosos"
+
             },
 
 
-            en: {
-                tituloPagina: "Mysterious Places | Mysterious Archives",
+            // =============================================
+            // INGLÉS
+            // =============================================
 
+            en: {
+
+                // NAVIGATION
                 navInicio: "Home",
                 navMitos: "Myths and Legends",
                 navOvnis: "UFOs",
                 navLugares: "Mysterious Places",
                 navParanormal: "Paranormal Phenomena",
 
-                tituloPrincipal: "Mysterious Places",
+                // INTRODUCTION
+                tituloPrincipal: "PLACES OF MYSTERY",
 
+                descripcionInicio:
+                    "Explore places in the department of Atlántico that hold unsettling stories, unexplained events, and accounts that have sparked the curiosity of local residents. Discover the mysteries surrounding these locations and learn about the stories hidden within their walls, corridors, and memories.",
+
+                // SECTIONS
                 casosDocumentados: "Documented Cases",
-
                 historiasPersonas: "Personal Stories",
 
-                ubicacionUniversal:
-                    "Barranquilla, Atlántico, Colombia.",
+                // EXPERIENCE 13
+                tituloUniversal: "Universal Cemetery",
+                ubicacionUniversal: "Barranquilla, Atlántico, Colombia.",
 
-                ubicacionCalancala:
-                    "Barranquilla, Atlántico, Colombia.",
+                // EXPERIENCE 14
+                tituloCalancala: "Calancala Cemetery",
+                ubicacionCalancala: "Barranquilla, Atlántico, Colombia.",
 
+                // EXPERIENCE 15
+                tituloHospital: "Barranquilla Hospital",
                 ubicacionHospital:
                     "Former Barranquilla Hospital, Barranquilla, Atlántico, Colombia.",
 
+                // EXPERIENCE 16
+                tituloUniversidad: "The Dead of Universidad Libre",
                 ubicacionUniversidad:
                     "Universidad Libre, Barranquilla, Atlántico, Colombia.",
 
-                ubicacionHotel:
-                    "Barranquilla, Atlántico, Colombia.",
+                // EXPERIENCE 17
+                tituloHotel: "Hotel El Prado",
+                ubicacionHotel: "Barranquilla, Atlántico, Colombia.",
 
+                // EXPERIENCE 18
+                tituloSeguro: "The Former Social Security Building",
                 ubicacionSeguro:
-                    "Former Social Security Hospital, Barranquilla, Atlántico, Colombia.",
+                    "Former Social Security building, Barranquilla, Atlántico, Colombia.",
 
-                verExperiencia:
-                    "View Experience"
+                // BUTTONS
+                verExperiencia: "View Experience",
+
+                // DOCUMENT TITLE
+                tituloPagina:
+                    "Mysterious Places | Mysterious Archives"
+
             }
 
         };
 
 
-        // Cambiar idioma
-        function cambiarIdioma(idioma) {
+        // =================================================
+        // FUNCIÓN PARA APLICAR LAS TRADUCCIONES
+        // =================================================
 
-            // Evitar idiomas no definidos
-            if (!traducciones[idioma]) return;
+        function aplicarIdioma(idioma) {
 
-            // Actualizar textos
+            // Validar idioma
+            if (!Object.prototype.hasOwnProperty.call(traduccionesPagina, idioma)) {
+                idioma = IDIOMA_PREDETERMINADO;
+            }
+
+            const diccionario = traduccionesPagina[idioma];
+
+
+            // Recorrer elementos traducibles
             document.querySelectorAll("[data-i18n]").forEach(elemento => {
 
                 const clave = elemento.getAttribute("data-i18n");
 
-                if (traducciones[idioma][clave]) {
-                    elemento.textContent = traducciones[idioma][clave];
+                if (Object.prototype.hasOwnProperty.call(diccionario, clave)) {
+
+                    elemento.textContent = diccionario[clave];
+
                 }
 
             });
 
-            // Actualizar título de la página
-            document.title = traducciones[idioma].tituloPagina;
+
+            // Actualizar título
+            document.title = diccionario.tituloPagina;
+
 
             // Actualizar idioma del documento
             document.documentElement.lang = idioma;
 
-            // Actualizar botones activos
-            document.getElementById("btn-es").classList.toggle(
-                "activo",
-                idioma === "es"
-            );
 
-            document.getElementById("btn-en").classList.toggle(
-                "activo",
-                idioma === "en"
-            );
+            // Actualizar botones
+            const botonES = document.getElementById("btn-es");
+            const botonEN = document.getElementById("btn-en");
 
-            // Guardar idioma seleccionado
-            localStorage.setItem("idiomaArchivosMisteriosos", idioma);
+
+            if (botonES) {
+
+                botonES.classList.toggle("activo", idioma === "es");
+
+                botonES.setAttribute(
+                    "aria-pressed",
+                    String(idioma === "es")
+                );
+
+            }
+
+
+            if (botonEN) {
+
+                botonEN.classList.toggle("activo", idioma === "en");
+
+                botonEN.setAttribute(
+                    "aria-pressed",
+                    String(idioma === "en")
+                );
+
+            }
+
+
+            // Guardar selección
+            try {
+
+                localStorage.setItem(CLAVE_IDIOMA, idioma);
+
+            } catch (error) {
+
+                console.warn(
+                    "No fue posible guardar el idioma seleccionado."
+                );
+
+            }
 
         }
 
 
-        // Recuperar idioma guardado o utilizar español
-        document.addEventListener("DOMContentLoaded", function () {
+        // =================================================
+        // RECUPERAR IDIOMA GUARDADO
+        // =================================================
 
-            const idiomaGuardado =
-                localStorage.getItem("idiomaArchivosMisteriosos") || "es";
+        function obtenerIdiomaGuardado() {
 
-            cambiarIdioma(idiomaGuardado);
+            try {
 
-        });
+                const idioma = localStorage.getItem(CLAVE_IDIOMA);
+
+                if (Object.prototype.hasOwnProperty.call(traduccionesPagina, idioma)) {
+                    return idioma;
+                }
+
+            } catch (error) {
+
+                console.warn(
+                    "No fue posible recuperar el idioma guardado."
+                );
+
+            }
+
+            return IDIOMA_PREDETERMINADO;
+
+        }
+
+
+        // =================================================
+        // INICIALIZAR SISTEMA
+        // =================================================
+
+        function iniciarSistemaIdiomas() {
+
+            const botonES = document.getElementById("btn-es");
+            const botonEN = document.getElementById("btn-en");
+
+
+            // Comprobar existencia de botones
+            if (!botonES || !botonEN) {
+
+                console.error(
+                    "No se encontraron los botones del selector de idioma."
+                );
+
+                return;
+
+            }
+
+
+            // Evento español
+            botonES.addEventListener("click", () => {
+
+                aplicarIdioma("es");
+
+            });
+
+
+            // Evento inglés
+            botonEN.addEventListener("click", () => {
+
+                aplicarIdioma("en");
+
+            });
+
+
+            // Aplicar idioma guardado
+            aplicarIdioma(obtenerIdiomaGuardado());
+
+
+        }
+
+
+        // =================================================
+        // EJECUTAR SISTEMA
+        // =================================================
+
+        iniciarSistemaIdiomas();
+
+
+    })();
 
     </script>
+
 
 </body>
 </html>

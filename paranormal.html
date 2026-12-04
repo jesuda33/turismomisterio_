@@ -6,7 +6,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Fenómenos Paranormales</title>
+    <title>Fenómenos Paranormales | Archivos Misteriosos</title>
 
     <link rel="stylesheet" href="style.css">
 
@@ -14,152 +14,333 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=VT323&display=swap" rel="stylesheet">
-
 </head>
 
 <body>
 
     <header>
-        <nav>
-            <a href="index.html" data-i18n="navInicio">Inicio</a>
-            <a href="mitos.html" data-i18n="navMitos">Mitos y Leyendas</a>
-            <a href="ovnis.html" data-i18n="navOvnis">Ovnis</a>
-            <a href="lugares.html" data-i18n="navLugares">Lugares Misteriosos</a>
-            <a href="paranormal.html" data-i18n="navParanormal">Fenómenos Paranormales</a>
+        <nav aria-label="Menú principal">
 
-            <!-- Selector de idioma -->
-            <div class="selector-idioma">
-                <button id="btn-es" class="activo" onclick="cambiarIdioma('es')">ES</button>
-                <button id="btn-en" onclick="cambiarIdioma('en')">EN</button>
+            <!-- INICIO -->
+            <a href="index.html">
+                <svg class="icono-menu" viewBox="0 0 24 24"
+                     xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                    <path d="M3 10.5L12 3l9 7.5"/>
+                    <path d="M5 10v11h14V10"/>
+                    <path d="M9 21v-7h6v7"/>
+                </svg>
+                <span data-i18n="navInicio">Inicio</span>
+            </a>
+
+            <!-- MITOS Y LEYENDAS -->
+            <a href="mitos.html">
+                <svg class="icono-menu" viewBox="0 0 24 24"
+                     xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                    <path d="M12 7 C9 4 5 4 2.5 5.5 V19 C6 17.5 9.5 18 12 20"/>
+                    <path d="M12 7 C15 4 19 4 21.5 5.5 V19 C18 17.5 14.5 18 12 20"/>
+                    <path d="M12 7V20"/>
+                </svg>
+                <span data-i18n="navMitos">Mitos y Leyendas</span>
+            </a>
+
+            <!-- OVNIS -->
+            <a href="ovnis.html">
+                <svg class="icono-menu" viewBox="0 0 24 24"
+                     xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                    <path d="M7 12 C7.5 7 10 5 12 5 S16.5 7 17 12"/>
+                    <path d="M3 13 C3 11 8 10 12 10 S21 11 21 13 C21 15 16 17 12 17 S3 15 3 13Z"/>
+                    <path d="M7 18L5 20"/>
+                    <path d="M12 18V21"/>
+                    <path d="M17 18L19 20"/>
+                </svg>
+                <span data-i18n="navOvnis">Ovnis</span>
+            </a>
+
+            <!-- LUGARES MISTERIOSOS -->
+            <a href="lugares.html">
+                <svg class="icono-menu" viewBox="0 0 24 24"
+                     xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                    <path d="M3 11L12 3L21 11"/>
+                    <path d="M5 10V21H19V10"/>
+                    <path d="M9 21V14H15V21"/>
+                </svg>
+                <span data-i18n="navLugares">Lugares Misteriosos</span>
+            </a>
+
+            <!-- FENÓMENOS PARANORMALES -->
+            <a href="paranormal.html">
+                <svg class="icono-menu" viewBox="0 0 24 24"
+                     xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                    <path d="M2 12 C4.5 7.5 8 5 12 5 S19.5 7.5 22 12 C19.5 16.5 16 19 12 19 S4.5 16.5 2 12Z"/>
+                    <circle cx="12" cy="12" r="3.5"/>
+                    <circle cx="12" cy="12" r="1"/>
+                </svg>
+                <span data-i18n="navParanormal">Fenómenos Paranormales</span>
+            </a>
+
+            <!-- SELECTOR DE IDIOMA -->
+            <div class="selector-idioma" aria-label="Seleccionar idioma">
+
+                <button type="button"
+                        id="btn-es"
+                        class="activo"
+                        aria-label="Español"
+                        aria-pressed="true">
+                    ES
+                </button>
+
+                <button type="button"
+                        id="btn-en"
+                        aria-label="English"
+                        aria-pressed="false">
+                    EN
+                </button>
+
             </div>
+
         </nav>
     </header>
 
+
     <main>
 
-        <h1 data-i18n="tituloPrincipal">Fenómenos Paranormales</h1>
+        <!-- PRESENTACIÓN DE LA CATEGORÍA -->
+        <section class="inicio">
 
+            <img
+                src="img/logo_6.svg"
+                alt="Logo de Archivos Misteriosos"
+                class="logo-principal"
+            >
 
-        <!-- Primera subsección: Casos documentados -->
+            <h1 data-i18n="tituloPrincipal">
+                FENÓMENOS PARANORMALES
+            </h1>
 
-        <section>
-
-            <h2 data-i18n="casosDocumentados">Casos documentados</h2>
-
-            <article>
-
-                <h3 data-i18n="nazisBarranquilla">Nazis en Barranquilla</h3>
-
-                <p data-i18n="ubicacionBarranquilla">
-                    Barranquilla, Atlántico.
-                </p>
-
-                <a href="experiencia_19.html" data-i18n="verExperiencia">
-                    Ver experiencia
-                </a>
-
-            </article>
-
-
-            <article>
-
-                <h3 data-i18n="masacreBananeras">La Masacre de las Bananeras</h3>
-
-                <p data-i18n="ubicacionCienaga">
-                    Zona bananera, Ciénaga, Magdalena.
-                </p>
-
-                <a href="experiencia_20.html" data-i18n="verExperiencia">
-                    Ver experiencia
-                </a>
-
-            </article>
-
-
-            <article>
-
-                <h3 data-i18n="rioMagdalena">Los misterios del río Magdalena</h3>
-
-                <p data-i18n="ubicacionBocasCeniza">
-                    Bocas de Ceniza, Barranquilla, Atlántico.
-                </p>
-
-                <a href="experiencia_21.html" data-i18n="verExperiencia">
-                    Ver experiencia
-                </a>
-
-            </article>
+            <p data-i18n="descripcionInicio">
+                Descubre las historias, relatos y testimonios sobre fenómenos paranormales ocurridos en el departamento del Atlántico. Explora apariciones inexplicables, presencias misteriosas, sucesos sobrenaturales y experiencias que desafían la lógica, adentrándote en relatos que mantienen viva la fascinación por lo desconocido y lo inexplicable.
+            </p>
 
         </section>
 
 
-        <!-- Segunda subsección: Historias de personas -->
+        <!-- CASOS DOCUMENTADOS -->
+        <section class="seccion-experiencias">
 
-        <section>
+            <h2 data-i18n="casosDocumentados">
+                Casos documentados
+            </h2>
 
-            <h2 data-i18n="historiasPersonas">Historias de personas</h2>
+            <div class="contenedor-experiencias">
 
-            <article>
+                <!-- EXPERIENCIA 19 -->
+                <article class="tarjeta-experiencia">
 
-                <h3 data-i18n="cuevaGarciaMarquez">La Cueva y Gabriel García Márquez</h3>
+                    <img src="img/nazis.jpg"
+                         alt="Imagen relacionada con la presencia alemana en Barranquilla"
+                         class="imagen-experiencia"
+                         loading="lazy">
 
-                <p data-i18n="ubicacionCueva">
-                    La Cueva, Barranquilla, Atlántico.
-                </p>
+                    <div class="contenido-tarjeta">
 
-                <a href="experiencia_22.html" data-i18n="verExperiencia">
-                    Ver experiencia
-                </a>
+                        <h3 data-i18n="nazisBarranquilla">
+                            Nazis en Barranquilla
+                        </h3>
 
-            </article>
+                        <p data-i18n="ubicacionBarranquilla">
+                            Barranquilla, Atlántico.
+                        </p>
 
+                        <a href="experiencia_19.html" data-i18n="verExperiencia">
+                            Ver experiencia
+                        </a>
 
-            <article>
+                    </div>
 
-                <h3 data-i18n="embalseGuajaro">Relatos del Embalse del Guájaro</h3>
-
-                <p data-i18n="ubicacionGuajaro">
-                    Embalse del Guájaro, Repelón, Atlántico.
-                </p>
-
-                <a href="experiencia_23.html" data-i18n="verExperiencia">
-                    Ver experiencia
-                </a>
-
-            </article>
+                </article>
 
 
-            <article>
+                <!-- EXPERIENCIA 20 -->
+                <article class="tarjeta-experiencia">
 
-                <h3 data-i18n="relatosUsiacuri">Voces y relatos de Usiacurí</h3>
+                    <img src="img/bananeras.jpg"
+                         alt="Imagen histórica relacionada con la zona bananera de Ciénaga"
+                         class="imagen-experiencia"
+                         loading="lazy">
 
-                <p data-i18n="ubicacionUsiacuri">
-                    Centro histórico de Usiacurí, Atlántico.
-                </p>
+                    <div class="contenido-tarjeta">
 
-                <a href="experiencia_24.html" data-i18n="verExperiencia">
-                    Ver experiencia
-                </a>
+                        <h3 data-i18n="masacreBananeras">
+                            La Masacre de las Bananeras
+                        </h3>
 
-            </article>
+                        <p data-i18n="ubicacionCienaga">
+                            Zona bananera, Ciénaga, Magdalena.
+                        </p>
+
+                        <a href="experiencia_20.html" data-i18n="verExperiencia">
+                            Ver experiencia
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+                <!-- EXPERIENCIA 21 -->
+                <article class="tarjeta-experiencia">
+
+                    <img src="img/magdalena.jpg"
+                         alt="Panorámica del río Magdalena en su desembocadura"
+                         class="imagen-experiencia"
+                         loading="lazy">
+
+                    <div class="contenido-tarjeta">
+
+                        <h3 data-i18n="rioMagdalena">
+                            Los misterios del río Magdalena
+                        </h3>
+
+                        <p data-i18n="ubicacionBocasCeniza">
+                            Bocas de Ceniza, Barranquilla, Atlántico.
+                        </p>
+
+                        <a href="experiencia_21.html" data-i18n="verExperiencia">
+                            Ver experiencia
+                        </a>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- HISTORIAS DE PERSONAS -->
+        <section class="seccion-experiencias">
+
+            <h2 data-i18n="historiasPersonas">
+                Historias de personas
+            </h2>
+
+            <div class="contenedor-experiencias">
+
+                <!-- EXPERIENCIA 22 -->
+                <article class="tarjeta-experiencia">
+
+                    <img src="img/lacueva.jpg"
+                         alt="Fachada del restaurante La Cueva en Barranquilla"
+                         class="imagen-experiencia"
+                         loading="lazy">
+
+                    <div class="contenido-tarjeta">
+
+                        <h3 data-i18n="cuevaGarciaMarquez">
+                            La Cueva y Gabriel García Márquez
+                        </h3>
+
+                        <p data-i18n="ubicacionCueva">
+                            La Cueva, Barranquilla, Atlántico.
+                        </p>
+
+                        <a href="experiencia_22.html" data-i18n="verExperiencia">
+                            Ver experiencia
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+                <!-- EXPERIENCIA 23 -->
+                <article class="tarjeta-experiencia">
+
+                    <img src="img/guajaro.jpg"
+                         alt="Paisaje del Embalse del Guájaro en Atlántico"
+                         class="imagen-experiencia"
+                         loading="lazy">
+
+                    <div class="contenido-tarjeta">
+
+                        <h3 data-i18n="embalseGuajaro">
+                            Relatos del Embalse del Guájaro
+                        </h3>
+
+                        <p data-i18n="ubicacionGuajaro">
+                            Embalse del Guájaro, Repelón, Atlántico.
+                        </p>
+
+                        <a href="experiencia_23.html" data-i18n="verExperiencia">
+                            Ver experiencia
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+                <!-- EXPERIENCIA 24 -->
+                <article class="tarjeta-experiencia">
+
+                    <img src="img/usiacuri.jpg"
+                         alt="Paisaje y arquitectura del centro histórico de Usiacurí"
+                         class="imagen-experiencia"
+                         loading="lazy">
+
+                    <div class="contenido-tarjeta">
+
+                        <h3 data-i18n="relatosUsiacuri">
+                            Voces y relatos de Usiacurí
+                        </h3>
+
+                        <p data-i18n="ubicacionUsiacuri">
+                            Centro histórico de Usiacurí, Atlántico.
+                        </p>
+
+                        <a href="experiencia_24.html" data-i18n="verExperiencia">
+                            Ver experiencia
+                        </a>
+
+                    </div>
+
+                </article>
+
+            </div>
 
         </section>
 
     </main>
 
 
-    <!-- ========================================
-         SISTEMA DE IDIOMAS
-    ======================================== -->
+    <!-- JAVASCRIPT GENERAL DEL SITIO -->
+    <script src="script.js"></script>
 
+
+    <!-- SISTEMA DE IDIOMAS -->
     <script>
+    (() => {
 
-        // Traducciones de la página
-        const traducciones = {
+        "use strict";
+
+        // =========================================
+        // 1. CONFIGURACIÓN
+        // =========================================
+
+        const CLAVE_IDIOMA = "idiomaArchivosMisteriosos";
+        const IDIOMA_PREDETERMINADO = "es";
+
+
+        // =========================================
+        // 2. DICCIONARIO DE TRADUCCIONES
+        // =========================================
+
+        const traduccionesPagina = {
 
             es: {
 
-                tituloPagina: "Fenómenos Paranormales",
+                tituloPagina: "Fenómenos Paranormales | Archivos Misteriosos",
 
                 navInicio: "Inicio",
                 navMitos: "Mitos y Leyendas",
@@ -167,7 +348,10 @@
                 navLugares: "Lugares Misteriosos",
                 navParanormal: "Fenómenos Paranormales",
 
-                tituloPrincipal: "Fenómenos Paranormales",
+                tituloPrincipal: "FENÓMENOS PARANORMALES",
+
+                descripcionInicio:
+                    "Descubre las historias, relatos y testimonios sobre fenómenos paranormales ocurridos en el departamento del Atlántico. Explora apariciones inexplicables, presencias misteriosas, sucesos sobrenaturales y experiencias que desafían la lógica, adentrándote en relatos que mantienen viva la fascinación por lo desconocido y lo inexplicable.",
 
                 casosDocumentados: "Casos documentados",
 
@@ -217,7 +401,7 @@
 
             en: {
 
-                tituloPagina: "Paranormal Phenomena",
+                tituloPagina: "Paranormal Phenomena | Mysterious Archives",
 
                 navInicio: "Home",
                 navMitos: "Myths and Legends",
@@ -225,7 +409,10 @@
                 navLugares: "Mysterious Places",
                 navParanormal: "Paranormal Phenomena",
 
-                tituloPrincipal: "Paranormal Phenomena",
+                tituloPrincipal: "PARANORMALES PHENOMENA",
+
+                descripcionInicio:
+                    "Discover stories, accounts, and testimonies about paranormal phenomena reported in the department of Atlántico. Explore unexplained apparitions, mysterious presences, supernatural events, and experiences that challenge logic, immersing yourself in accounts that keep the fascination with the unknown and the inexplicable alive.",
 
                 casosDocumentados: "Documented Cases",
 
@@ -233,19 +420,19 @@
                     "Nazis in Barranquilla",
 
                 ubicacionBarranquilla:
-                    "Barranquilla, Atlántico.",
+                    "Barranquilla, Atlántico, Colombia.",
 
                 masacreBananeras:
                     "The Banana Massacre",
 
                 ubicacionCienaga:
-                    "Banana-growing region, Ciénaga, Magdalena.",
+                    "Banana-growing region, Ciénaga, Magdalena, Colombia.",
 
                 rioMagdalena:
                     "The Mysteries of the Magdalena River",
 
                 ubicacionBocasCeniza:
-                    "Bocas de Ceniza, Barranquilla, Atlántico.",
+                    "Bocas de Ceniza, Barranquilla, Atlántico, Colombia.",
 
                 historiasPersonas:
                     "Personal Stories",
@@ -254,19 +441,19 @@
                     "La Cueva and Gabriel García Márquez",
 
                 ubicacionCueva:
-                    "La Cueva, Barranquilla, Atlántico.",
+                    "La Cueva, Barranquilla, Atlántico, Colombia.",
 
                 embalseGuajaro:
                     "Stories of the Guájaro Reservoir",
 
                 ubicacionGuajaro:
-                    "Guájaro Reservoir, Repelón, Atlántico.",
+                    "Guájaro Reservoir, Repelón, Atlántico, Colombia.",
 
                 relatosUsiacuri:
                     "Voices and Stories of Usiacurí",
 
                 ubicacionUsiacuri:
-                    "Historic Center of Usiacurí, Atlántico.",
+                    "Historic Center of Usiacurí, Atlántico, Colombia.",
 
                 verExperiencia:
                     "View Experience"
@@ -276,56 +463,144 @@
         };
 
 
-        // Función para cambiar el idioma
-        function cambiarIdioma(idioma) {
+        // =========================================
+        // 3. APLICAR IDIOMA
+        // =========================================
 
-            // Comprobar que el idioma exista
-            if (!traducciones[idioma]) return;
+        function aplicarIdioma(idioma) {
 
-            // Recorrer los elementos que tienen traducción
+            // Validar idioma
+            if (!Object.prototype.hasOwnProperty.call(
+                traduccionesPagina,
+                idioma
+            )) {
+                idioma = IDIOMA_PREDETERMINADO;
+            }
+
+
+            // Traducir elementos HTML
             document.querySelectorAll("[data-i18n]").forEach(elemento => {
 
                 const clave = elemento.getAttribute("data-i18n");
 
-                if (traducciones[idioma][clave]) {
-                    elemento.textContent = traducciones[idioma][clave];
+                if (Object.prototype.hasOwnProperty.call(
+                    traduccionesPagina[idioma],
+                    clave
+                )) {
+                    elemento.textContent = traduccionesPagina[idioma][clave];
                 }
 
             });
 
-            // Actualizar el título de la pestaña
-            document.title = traducciones[idioma].tituloPagina;
 
-            // Actualizar el idioma del documento
+            // Actualizar título de la pestaña
+            document.title = traduccionesPagina[idioma].tituloPagina;
+
+
+            // Actualizar idioma del documento
             document.documentElement.lang = idioma;
 
-            // Actualizar el botón activo
-            document.getElementById("btn-es").classList.toggle(
-                "activo",
-                idioma === "es"
-            );
 
-            document.getElementById("btn-en").classList.toggle(
-                "activo",
-                idioma === "en"
-            );
+            // Actualizar botones
+            const botonEspanol = document.getElementById("btn-es");
+            const botonIngles = document.getElementById("btn-en");
 
-            // Guardar el idioma seleccionado
-            localStorage.setItem("idiomaArchivosMisteriosos", idioma);
+            if (botonEspanol && botonIngles) {
+
+                botonEspanol.classList.toggle("activo", idioma === "es");
+                botonIngles.classList.toggle("activo", idioma === "en");
+
+                botonEspanol.setAttribute(
+                    "aria-pressed",
+                    String(idioma === "es")
+                );
+
+                botonIngles.setAttribute(
+                    "aria-pressed",
+                    String(idioma === "en")
+                );
+
+            }
+
+
+            // Guardar idioma seleccionado
+            try {
+
+                localStorage.setItem(CLAVE_IDIOMA, idioma);
+
+            } catch (error) {
+
+                console.warn("No fue posible guardar el idioma seleccionado.");
+
+            }
 
         }
 
 
-        // Cargar el idioma guardado al abrir la página
-        document.addEventListener("DOMContentLoaded", function () {
+        // =========================================
+        // 4. RECUPERAR IDIOMA GUARDADO
+        // =========================================
 
-            const idiomaGuardado =
-                localStorage.getItem("idiomaArchivosMisteriosos") || "es";
+        function obtenerIdiomaGuardado() {
 
-            cambiarIdioma(idiomaGuardado);
+            try {
 
-        });
+                const idiomaGuardado = localStorage.getItem(CLAVE_IDIOMA);
 
+                if (Object.prototype.hasOwnProperty.call(
+                    traduccionesPagina,
+                    idiomaGuardado
+                )) {
+                    return idiomaGuardado;
+                }
+
+            } catch (error) {
+
+                console.warn("No fue posible recuperar el idioma guardado.");
+
+            }
+
+            return IDIOMA_PREDETERMINADO;
+
+        }
+
+
+        // =========================================
+        // 5. INICIALIZAR SISTEMA DE IDIOMAS
+        // =========================================
+
+        function iniciarSistemaIdiomas() {
+
+            const botonEspanol = document.getElementById("btn-es");
+            const botonIngles = document.getElementById("btn-en");
+
+            if (!botonEspanol || !botonIngles) {
+                return;
+            }
+
+            // Evento para español
+            botonEspanol.addEventListener("click", () => {
+                aplicarIdioma("es");
+            });
+
+            // Evento para inglés
+            botonIngles.addEventListener("click", () => {
+                aplicarIdioma("en");
+            });
+
+            // Aplicar idioma guardado
+            aplicarIdioma(obtenerIdiomaGuardado());
+
+        }
+
+
+        // =========================================
+        // 6. EJECUTAR SISTEMA
+        // =========================================
+
+        iniciarSistemaIdiomas();
+
+    })();
     </script>
 
 </body>

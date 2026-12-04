@@ -6,7 +6,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Ovnis y Fenómenos Extraterrestres</title>
+    <title>Ovnis y Fenómenos Extraterrestres | Archivos Misteriosos</title>
 
     <link rel="stylesheet" href="style.css">
 
@@ -19,276 +19,731 @@
 
 <body>
 
-    <header>
-        <nav>
-            <a href="index.html" data-i18n="navInicio">Inicio</a>
-            <a href="mitos.html" data-i18n="navMitos">Mitos y Leyendas</a>
-            <a href="ovnis.html" data-i18n="navOvnis">Ovnis</a>
-            <a href="lugares.html" data-i18n="navLugares">Lugares Misteriosos</a>
-            <a href="paranormal.html" data-i18n="navParanormal">Fenómenos Paranormales</a>
+    <!-- =====================================================
+         1. MENÚ DE NAVEGACIÓN
+    ====================================================== -->
 
-            <!-- Selector de idioma -->
-            <div class="selector-idioma">
-                <button id="btn-es" class="activo" onclick="cambiarIdioma('es')">ES</button>
-                <button id="btn-en" onclick="cambiarIdioma('en')">EN</button>
+    <header>
+
+        <nav aria-label="Menú principal">
+
+            <!-- INICIO -->
+            <a href="index.html">
+
+                <svg class="icono-menu" viewBox="0 0 24 24"
+                     xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+
+                    <path d="M3 10.5L12 3l9 7.5"/>
+                    <path d="M5 10v11h14V10"/>
+                    <path d="M9 21v-7h6v7"/>
+
+                </svg>
+
+                <span data-i18n="navInicio">Inicio</span>
+
+            </a>
+
+
+            <!-- MITOS Y LEYENDAS -->
+            <a href="mitos.html">
+
+                <svg class="icono-menu" viewBox="0 0 24 24"
+                     xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+
+                    <path d="M12 7 C9 4 5 4 2.5 5.5 V19 C6 17.5 9.5 18 12 20"/>
+                    <path d="M12 7 C15 4 19 4 21.5 5.5 V19 C18 17.5 14.5 18 12 20"/>
+                    <path d="M12 7V20"/>
+
+                </svg>
+
+                <span data-i18n="navMitos">Mitos y Leyendas</span>
+
+            </a>
+
+
+            <!-- OVNIS -->
+            <a href="ovnis.html">
+
+                <svg class="icono-menu" viewBox="0 0 24 24"
+                     xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+
+                    <path d="M7 12 C7.5 7 10 5 12 5 S16.5 7 17 12"/>
+                    <path d="M3 13 C3 11 8 10 12 10 S21 11 21 13 C21 15 16 17 12 17 S3 15 3 13Z"/>
+                    <path d="M7 18L5 20"/>
+                    <path d="M12 18V21"/>
+                    <path d="M17 18L19 20"/>
+
+                </svg>
+
+                <span data-i18n="navOvnis">Ovnis</span>
+
+            </a>
+
+
+            <!-- LUGARES MISTERIOSOS -->
+            <a href="lugares.html">
+
+                <svg class="icono-menu" viewBox="0 0 24 24"
+                     xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+
+                    <path d="M3 11L12 3L21 11"/>
+                    <path d="M5 10V21H19V10"/>
+                    <path d="M9 21V14H15V21"/>
+
+                </svg>
+
+                <span data-i18n="navLugares">Lugares Misteriosos</span>
+
+            </a>
+
+
+            <!-- FENÓMENOS PARANORMALES -->
+            <a href="paranormal.html">
+
+                <svg class="icono-menu" viewBox="0 0 24 24"
+                     xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+
+                    <path d="M2 12 C4.5 7.5 8 5 12 5 S19.5 7.5 22 12 C19.5 16.5 16 19 12 19 S4.5 16.5 2 12Z"/>
+                    <circle cx="12" cy="12" r="3.5"/>
+                    <circle cx="12" cy="12" r="1"/>
+
+                </svg>
+
+                <span data-i18n="navParanormal">Fenómenos Paranormales</span>
+
+            </a>
+
+
+            <!-- SELECTOR DE IDIOMA -->
+            <div class="selector-idioma"
+                 role="group"
+                 aria-label="Seleccionar idioma">
+
+                <button
+                    type="button"
+                    id="btn-es"
+                    class="activo"
+                    aria-label="Español"
+                    aria-pressed="true">
+
+                    ES
+
+                </button>
+
+                <button
+                    type="button"
+                    id="btn-en"
+                    aria-label="English"
+                    aria-pressed="false">
+
+                    EN
+
+                </button>
+
             </div>
+
         </nav>
+
     </header>
 
 
+    <!-- =====================================================
+         2. CONTENIDO PRINCIPAL
+    ====================================================== -->
+
     <main>
 
-        <h1 data-i18n="tituloPrincipal">Ovnis y Fenómenos Extraterrestres</h1>
 
+        <!-- PRESENTACIÓN DE LA CATEGORÍA -->
+        <section class="inicio">
 
-        <!-- Primera subsección: Casos documentados -->
+            <img
+                src="img/logo.svg"
+                alt="Logo de Archivos Misteriosos"
+                class="logo-principal"
+            >
 
-        <section>
+            <h1 data-i18n="tituloPrincipal">
+                OVNIS Y FENÓMENOS EXTRATERRESTRES
+            </h1>
 
-            <h2 data-i18n="casosDocumentados">Casos documentados</h2>
+            <p data-i18n="descripcionInicio">
 
-            <article>
+                Descubre las historias y los relatos sobre avistamientos
+                de ovnis y fenómenos extraterrestres en el departamento
+                del Atlántico. Explora testimonios, sucesos inexplicables
+                y misterios que alimentan la curiosidad sobre la posible
+                presencia de vida más allá de nuestro planeta.
 
-                <h3>OVNIS sobre Barranquilla</h3>
-
-                <p data-i18n="ubicacionBarranquilla">
-                    Armada Nacional, Barranquilla, Atlántico.
-                </p>
-
-                <a href="experiencia_7.html" data-i18n="verExperiencia">
-                    Ver experiencia
-                </a>
-
-            </article>
-
-
-            <article>
-
-                <h3>Luces sobre Puerto Colombia</h3>
-
-                <p data-i18n="ubicacionPuerto">
-                    Zona costera / Malecón, Puerto Colombia, Atlántico.
-                </p>
-
-                <a href="experiencia_8.html" data-i18n="verExperiencia">
-                    Ver experiencia
-                </a>
-
-            </article>
-
-
-            <article>
-
-                <h3>El cielo de Sabanalarga</h3>
-
-                <p data-i18n="ubicacionSabanalarga">
-                    Zona rural de Sabanalarga, Sabanalarga, Atlántico.
-                </p>
-
-                <a href="experiencia_9.html" data-i18n="verExperiencia">
-                    Ver experiencia
-                </a>
-
-            </article>
+            </p>
 
         </section>
 
 
-        <!-- Segunda subsección: Historias de personas -->
 
-        <section>
+        <!-- =================================================
+             3. CASOS DOCUMENTADOS
+        ================================================== -->
 
-            <h2 data-i18n="historiasPersonas">Historias de personas</h2>
+        <section class="seccion-experiencias">
 
-            <article>
-
-                <h3>Las luces de Punta Astilleros</h3>
-
-                <p data-i18n="ubicacionPunta">
-                    Punta Astilleros, Piojó, Atlántico.
-                </p>
-
-                <a href="experiencia_10.html" data-i18n="verExperiencia">
-                    Ver experiencia
-                </a>
-
-            </article>
+            <h2 data-i18n="casosDocumentados">
+                Casos documentados
+            </h2>
 
 
-            <article>
-
-                <h3>Una noche frente al Caribe</h3>
-
-                <p data-i18n="ubicacionSalinas">
-                    Salinas del Rey, Juan de Acosta, Atlántico.
-                </p>
-
-                <a href="experiencia_11.html" data-i18n="verExperiencia">
-                    Ver experiencia
-                </a>
-
-            </article>
+            <div class="contenedor-experiencias">
 
 
-            <article>
+                <!-- EXPERIENCIA 7 -->
+                <article class="tarjeta-experiencia">
 
-                <h3>El cielo sobre Piojó</h3>
+                    <img
+                        src="img/barranquilla_noche.jpg"
+                        alt="Representación de un objeto volador no identificado sobre Barranquilla"
+                        class="imagen-experiencia"
+                        loading="lazy"
+                    >
 
-                <p data-i18n="ubicacionPiojo">
-                    Zona rural de Piojó, Atlántico.
-                </p>
+                    <div class="contenido-tarjeta">
 
-                <a href="experiencia_12.html" data-i18n="verExperiencia">
-                    Ver experiencia
-                </a>
+                        <h3 data-i18n="tituloBarranquilla">
+                            OVNIS sobre Barranquilla
+                        </h3>
 
-            </article>
+                        <p data-i18n="ubicacionBarranquilla">
+                            Armada Nacional, Barranquilla, Atlántico.
+                        </p>
+
+                        <a href="experiencia_7.html"
+                           data-i18n="verExperiencia">
+
+                            Ver experiencia
+
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+
+                <!-- EXPERIENCIA 8 -->
+                <article class="tarjeta-experiencia">
+
+                    <img
+                        src="img/puerto.jpg"
+                        alt="Representación de luces misteriosas sobre la costa de Puerto Colombia"
+                        class="imagen-experiencia"
+                        loading="lazy"
+                    >
+
+                    <div class="contenido-tarjeta">
+
+                        <h3 data-i18n="tituloPuerto">
+                            Luces sobre Puerto Colombia
+                        </h3>
+
+                        <p data-i18n="ubicacionPuerto">
+                            Zona costera / Malecón, Puerto Colombia, Atlántico.
+                        </p>
+
+                        <a href="experiencia_8.html"
+                           data-i18n="verExperiencia">
+
+                            Ver experiencia
+
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+
+                <!-- EXPERIENCIA 9 -->
+                <article class="tarjeta-experiencia">
+
+                    <img
+                        src="img/sabanalarga.jpeg"
+                        alt="Cielo nocturno sobre la zona rural de Sabanalarga"
+                        class="imagen-experiencia"
+                        loading="lazy"
+                    >
+
+                    <div class="contenido-tarjeta">
+
+                        <h3 data-i18n="tituloSabanalarga">
+                            El cielo de Sabanalarga
+                        </h3>
+
+                        <p data-i18n="ubicacionSabanalarga">
+                            Zona rural de Sabanalarga, Sabanalarga, Atlántico.
+                        </p>
+
+                        <a href="experiencia_9.html"
+                           data-i18n="verExperiencia">
+
+                            Ver experiencia
+
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =================================================
+             4. HISTORIAS DE PERSONAS
+        ================================================== -->
+
+        <section class="seccion-experiencias">
+
+            <h2 data-i18n="historiasPersonas">
+                Historias de personas
+            </h2>
+
+
+            <div class="contenedor-experiencias">
+
+
+                <!-- EXPERIENCIA 10 -->
+                <article class="tarjeta-experiencia">
+
+                    <img
+                        src="img/punta.jpg"
+                        alt="Representación de luces misteriosas sobre Punta Astilleros"
+                        class="imagen-experiencia"
+                        loading="lazy"
+                    >
+
+                    <div class="contenido-tarjeta">
+
+                        <h3 data-i18n="tituloPunta">
+                            Las luces de Punta Astilleros
+                        </h3>
+
+                        <p data-i18n="ubicacionPunta">
+                            Punta Astilleros, Piojó, Atlántico.
+                        </p>
+
+                        <a href="experiencia_10.html"
+                           data-i18n="verExperiencia">
+
+                            Ver experiencia
+
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+
+                <!-- EXPERIENCIA 11 -->
+                <article class="tarjeta-experiencia">
+
+                    <img
+                        src="img/playa.jpg"
+                        alt="Cielo nocturno sobre el mar Caribe"
+                        class="imagen-experiencia"
+                        loading="lazy"
+                    >
+
+                    <div class="contenido-tarjeta">
+
+                        <h3 data-i18n="tituloSalinas">
+                            Una noche frente al Caribe
+                        </h3>
+
+                        <p data-i18n="ubicacionSalinas">
+                            Salinas del Rey, Juan de Acosta, Atlántico.
+                        </p>
+
+                        <a href="experiencia_11.html"
+                           data-i18n="verExperiencia">
+
+                            Ver experiencia
+
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+
+                <!-- EXPERIENCIA 12 -->
+                <article class="tarjeta-experiencia">
+
+                    <img
+                        src="img/piojo.jpg"
+                        alt="Cielo nocturno sobre la zona rural de Piojó"
+                        class="imagen-experiencia"
+                        loading="lazy"
+                    >
+
+                    <div class="contenido-tarjeta">
+
+                        <h3 data-i18n="tituloPiojo">
+                            El cielo sobre Piojó
+                        </h3>
+
+                        <p data-i18n="ubicacionPiojo">
+                            Zona rural de Piojó, Atlántico.
+                        </p>
+
+                        <a href="experiencia_12.html"
+                           data-i18n="verExperiencia">
+
+                            Ver experiencia
+
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+            </div>
 
         </section>
 
     </main>
 
 
-    <!-- ========================================
-         SISTEMA DE IDIOMAS
-    ======================================== -->
+
+    <!-- =====================================================
+         5. JAVASCRIPT GENERAL DEL SITIO
+    ====================================================== -->
+
+    <script src="script.js"></script>
+
+
+
+    <!-- =====================================================
+         6. SISTEMA DE IDIOMAS INTEGRADO
+    ====================================================== -->
 
     <script>
 
-        // Traducciones de la página
-        const traducciones = {
+    (() => {
+
+        "use strict";
+
+
+        // =================================================
+        // CONFIGURACIÓN
+        // =================================================
+
+        const CLAVE_IDIOMA = "idiomaArchivosMisteriosos";
+        const IDIOMA_PREDETERMINADO = "es";
+
+
+        // =================================================
+        // DICCIONARIO DE TRADUCCIONES
+        // =================================================
+
+        const traduccionesPagina = {
+
+            // =============================================
+            // ESPAÑOL
+            // =============================================
 
             es: {
-                tituloPagina: "Ovnis y Fenómenos Extraterrestres",
 
+                // NAVEGACIÓN
                 navInicio: "Inicio",
                 navMitos: "Mitos y Leyendas",
                 navOvnis: "Ovnis",
-                navLugares: "Lugares Misteriosos",
+                navLugares: "Lugares de misterio",
                 navParanormal: "Fenómenos Paranormales",
 
-                tituloPrincipal: "Ovnis y Fenómenos Extraterrestres",
+                // PRESENTACIÓN
+                tituloPrincipal: "OVNIS Y FENÓMENOS EXTRATERRESTRES",
 
+                descripcionInicio:
+                    "Descubre las historias y los relatos sobre avistamientos de ovnis y fenómenos extraterrestres en el departamento del Atlántico. Explora testimonios, sucesos inexplicables y misterios que alimentan la curiosidad sobre la posible presencia de vida más allá de nuestro planeta.",
+
+                // SECCIONES
                 casosDocumentados: "Casos documentados",
+                historiasPersonas: "Historias de personas",
 
+                // EXPERIENCIA 7
+                tituloBarranquilla: "OVNIS sobre Barranquilla",
                 ubicacionBarranquilla:
                     "Armada Nacional, Barranquilla, Atlántico.",
 
+                // EXPERIENCIA 8
+                tituloPuerto: "Luces sobre Puerto Colombia",
                 ubicacionPuerto:
                     "Zona costera / Malecón, Puerto Colombia, Atlántico.",
 
+                // EXPERIENCIA 9
+                tituloSabanalarga: "El cielo de Sabanalarga",
                 ubicacionSabanalarga:
                     "Zona rural de Sabanalarga, Sabanalarga, Atlántico.",
 
-                historiasPersonas:
-                    "Historias de personas",
-
+                // EXPERIENCIA 10
+                tituloPunta: "Las luces de Punta Astilleros",
                 ubicacionPunta:
                     "Punta Astilleros, Piojó, Atlántico.",
 
+                // EXPERIENCIA 11
+                tituloSalinas: "Una noche frente al Caribe",
                 ubicacionSalinas:
                     "Salinas del Rey, Juan de Acosta, Atlántico.",
 
+                // EXPERIENCIA 12
+                tituloPiojo: "El cielo sobre Piojó",
                 ubicacionPiojo:
                     "Zona rural de Piojó, Atlántico.",
 
-                verExperiencia:
-                    "Ver experiencia"
+                // BOTONES
+                verExperiencia: "Ver experiencia",
+
+                // TÍTULO DEL DOCUMENTO
+                tituloPagina:
+                    "Ovnis y Fenómenos Extraterrestres | Archivos Misteriosos"
+
             },
 
 
-            en: {
-                tituloPagina: "UFOs and Extraterrestrial Phenomena",
+            // =============================================
+            // INGLÉS
+            // =============================================
 
+            en: {
+
+                // NAVIGATION
                 navInicio: "Home",
                 navMitos: "Myths and Legends",
                 navOvnis: "UFOs",
                 navLugares: "Mysterious Places",
                 navParanormal: "Paranormal Phenomena",
 
-                tituloPrincipal: "UFOs and Extraterrestrial Phenomena",
+                // INTRODUCTION
+                tituloPrincipal: "UFOs AND EXTRATERRESTRIAL PHENOMENA",
 
+                descripcionInicio:
+                    "Discover stories and accounts of UFO sightings and extraterrestrial phenomena in the department of Atlántico. Explore testimonies, unexplained events and mysteries that spark curiosity about the possible presence of life beyond our planet.",
+
+                // SECTIONS
                 casosDocumentados: "Documented Cases",
+                historiasPersonas: "Personal Stories",
 
+                // EXPERIENCE 7
+                tituloBarranquilla: "UFOs over Barranquilla",
                 ubicacionBarranquilla:
-                    "National Navy, Barranquilla, Atlántico.",
+                    "Colombian Navy, Barranquilla, Atlántico, Colombia.",
 
+                // EXPERIENCE 8
+                tituloPuerto: "Lights over Puerto Colombia",
                 ubicacionPuerto:
-                    "Coastal area / Boardwalk, Puerto Colombia, Atlántico.",
+                    "Coastal area / Boardwalk, Puerto Colombia, Atlántico, Colombia.",
 
+                // EXPERIENCE 9
+                tituloSabanalarga: "The Sky over Sabanalarga",
                 ubicacionSabanalarga:
-                    "Rural area of Sabanalarga, Sabanalarga, Atlántico.",
+                    "Rural area of Sabanalarga, Sabanalarga, Atlántico, Colombia.",
 
-                historiasPersonas:
-                    "Personal Stories",
-
+                // EXPERIENCE 10
+                tituloPunta: "The Lights of Punta Astilleros",
                 ubicacionPunta:
-                    "Punta Astilleros, Piojó, Atlántico.",
+                    "Punta Astilleros, Piojó, Atlántico, Colombia.",
 
+                // EXPERIENCE 11
+                tituloSalinas: "A Night Facing the Caribbean",
                 ubicacionSalinas:
-                    "Salinas del Rey, Juan de Acosta, Atlántico.",
+                    "Salinas del Rey, Juan de Acosta, Atlántico, Colombia.",
 
+                // EXPERIENCE 12
+                tituloPiojo: "The Sky over Piojó",
                 ubicacionPiojo:
-                    "Rural area of Piojó, Atlántico.",
+                    "Rural area of Piojó, Atlántico, Colombia.",
 
-                verExperiencia:
-                    "View Experience"
+                // BUTTONS
+                verExperiencia: "View Experience",
+
+                // DOCUMENT TITLE
+                tituloPagina:
+                    "UFOs and Extraterrestrial Phenomena | Mysterious Archives"
+
             }
 
         };
 
 
-        // Función para cambiar el idioma
-        function cambiarIdioma(idioma) {
+        // =================================================
+        // FUNCIÓN PARA APLICAR LAS TRADUCCIONES
+        // =================================================
 
-            // Comprobar que el idioma exista
-            if (!traducciones[idioma]) return;
+        function aplicarIdioma(idioma) {
 
-            // Recorrer los elementos que tienen traducción
+            // Validar idioma
+            if (!Object.prototype.hasOwnProperty.call(traduccionesPagina, idioma)) {
+                idioma = IDIOMA_PREDETERMINADO;
+            }
+
+            const diccionario = traduccionesPagina[idioma];
+
+
+            // Recorrer elementos traducibles
             document.querySelectorAll("[data-i18n]").forEach(elemento => {
 
                 const clave = elemento.getAttribute("data-i18n");
 
-                if (traducciones[idioma][clave]) {
-                    elemento.textContent = traducciones[idioma][clave];
+                if (Object.prototype.hasOwnProperty.call(diccionario, clave)) {
+
+                    elemento.textContent = diccionario[clave];
+
                 }
 
             });
 
-            // Actualizar el título de la pestaña
-            document.title = traducciones[idioma].tituloPagina;
 
-            // Actualizar el idioma del documento
+            // Actualizar título
+            document.title = diccionario.tituloPagina;
+
+
+            // Actualizar idioma del documento
             document.documentElement.lang = idioma;
 
-            // Actualizar el botón activo
-            document.getElementById("btn-es").classList.toggle(
-                "activo",
-                idioma === "es"
-            );
 
-            document.getElementById("btn-en").classList.toggle(
-                "activo",
-                idioma === "en"
-            );
+            // Actualizar botones
+            const botonES = document.getElementById("btn-es");
+            const botonEN = document.getElementById("btn-en");
 
-            // Guardar el idioma seleccionado
-            localStorage.setItem("idiomaArchivosMisteriosos", idioma);
+
+            if (botonES) {
+
+                botonES.classList.toggle("activo", idioma === "es");
+
+                botonES.setAttribute(
+                    "aria-pressed",
+                    String(idioma === "es")
+                );
+
+            }
+
+
+            if (botonEN) {
+
+                botonEN.classList.toggle("activo", idioma === "en");
+
+                botonEN.setAttribute(
+                    "aria-pressed",
+                    String(idioma === "en")
+                );
+
+            }
+
+
+            // Guardar selección
+            try {
+
+                localStorage.setItem(CLAVE_IDIOMA, idioma);
+
+            } catch (error) {
+
+                console.warn(
+                    "No fue posible guardar el idioma seleccionado."
+                );
+
+            }
 
         }
 
 
-        // Cargar el idioma guardado al abrir la página
-        document.addEventListener("DOMContentLoaded", function () {
+        // =================================================
+        // RECUPERAR IDIOMA GUARDADO
+        // =================================================
 
-            const idiomaGuardado =
-                localStorage.getItem("idiomaArchivosMisteriosos") || "es";
+        function obtenerIdiomaGuardado() {
 
-            cambiarIdioma(idiomaGuardado);
+            try {
 
-        });
+                const idioma = localStorage.getItem(CLAVE_IDIOMA);
+
+                if (Object.prototype.hasOwnProperty.call(traduccionesPagina, idioma)) {
+                    return idioma;
+                }
+
+            } catch (error) {
+
+                console.warn(
+                    "No fue posible recuperar el idioma guardado."
+                );
+
+            }
+
+            return IDIOMA_PREDETERMINADO;
+
+        }
+
+
+        // =================================================
+        // INICIALIZAR SISTEMA
+        // =================================================
+
+        function iniciarSistemaIdiomas() {
+
+            const botonES = document.getElementById("btn-es");
+            const botonEN = document.getElementById("btn-en");
+
+
+            // Comprobar existencia de botones
+            if (!botonES || !botonEN) {
+
+                console.error(
+                    "No se encontraron los botones del selector de idioma."
+                );
+
+                return;
+
+            }
+
+
+            // Evento español
+            botonES.addEventListener("click", () => {
+
+                aplicarIdioma("es");
+
+            });
+
+
+            // Evento inglés
+            botonEN.addEventListener("click", () => {
+
+                aplicarIdioma("en");
+
+            });
+
+
+            // Aplicar idioma guardado
+            aplicarIdioma(obtenerIdiomaGuardado());
+
+
+        }
+
+
+        // =================================================
+        // EJECUTAR SISTEMA
+        // =================================================
+
+        iniciarSistemaIdiomas();
+
+
+    })();
 
     </script>
+
 
 </body>
 </html>
