@@ -1,0 +1,302 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Archivos Misteriosos</title>
+
+    <!-- ========================================
+         TIPOGRAFIA RETRO: VT323
+    ======================================== -->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=VT323&display=swap"
+          rel="stylesheet">
+
+
+    <!-- ========================================
+         CSS DEL SITIO
+    ======================================== -->
+
+    <link rel="stylesheet" href="style.css">
+
+
+    <!-- ========================================
+         ESTILOS DE MAPLIBRE
+    ======================================== -->
+
+    <link rel="stylesheet"
+          href="https://unpkg.com/maplibre-gl@5/dist/maplibre-gl.css">
+
+</head>
+
+
+<body>
+
+
+    <!-- ========================================
+         MENU DE NAVEGACION
+    ======================================== -->
+
+    <nav aria-label="Menú principal">
+
+
+        <!-- INICIO -->
+
+        <a href="index.html">
+
+            <svg class="icono-menu"
+                 viewBox="0 0 24 24"
+                 xmlns="http://www.w3.org/2000/svg"
+                 aria-hidden="true">
+
+                <path d="M3 10.5L12 3l9 7.5"/>
+                <path d="M5 10v11h14V10"/>
+                <path d="M9 21v-7h6v7"/>
+
+            </svg>
+
+            <span data-i18n="inicio">Inicio</span>
+
+        </a>
+
+
+        <!-- MITOS Y LEYENDAS -->
+
+        <a href="mitos.html">
+
+            <svg class="icono-menu"
+                 viewBox="0 0 24 24"
+                 xmlns="http://www.w3.org/2000/svg"
+                 aria-hidden="true">
+
+                <path d="M12 7
+                    C9 4 5 4 2.5 5.5
+                    V19 C6 17.5 9.5 18 12 20"/>
+
+                <path d="M12 7
+                    C15 4 19 4 21.5 5.5
+                    V19 C18 17.5 14.5 18 12 20"/>
+
+                <path d="M12 7V20"/>
+
+            </svg>
+
+            <span data-i18n="mitos">Mitos y Leyendas</span>
+
+        </a>
+
+
+        <!-- OVNIS -->
+
+        <a href="ovnis.html">
+
+            <svg class="icono-menu"
+                 viewBox="0 0 24 24"
+                 xmlns="http://www.w3.org/2000/svg"
+                 aria-hidden="true">
+
+                <path d="M7 12
+                    C7.5 7 10 5 12 5
+                    S16.5 7 17 12"/>
+
+                <path d="M3 13
+                    C3 11 8 10 12 10
+                    S21 11 21 13
+                    C21 15 16 17 12 17
+                    S3 15 3 13Z"/>
+
+                <path d="M7 18L5 20"/>
+                <path d="M12 18V21"/>
+                <path d="M17 18L19 20"/>
+
+            </svg>
+
+            <span data-i18n="ovnis">Ovnis</span>
+
+        </a>
+
+
+        <!-- LUGARES MISTERIOSOS -->
+
+        <a href="lugares.html">
+
+            <svg class="icono-menu"
+                 viewBox="0 0 24 24"
+                 xmlns="http://www.w3.org/2000/svg"
+                 aria-hidden="true">
+
+                <path d="M3 11L12 3L21 11"/>
+                <path d="M5 10V21H19V10"/>
+                <path d="M9 21V14H15V21"/>
+
+            </svg>
+
+            <span data-i18n="lugares">Lugares Misteriosos</span>
+
+        </a>
+
+
+        <!-- FENOMENOS PARANORMALES -->
+
+        <a href="paranormal.html">
+
+            <svg class="icono-menu"
+                 viewBox="0 0 24 24"
+                 xmlns="http://www.w3.org/2000/svg"
+                 aria-hidden="true">
+
+                <path d="M2 12
+                    C4.5 7.5 8 5 12 5
+                    S19.5 7.5 22 12
+                    C19.5 16.5 16 19 12 19
+                    S4.5 16.5 2 12Z"/>
+
+                <circle cx="12" cy="12" r="3.5"/>
+                <circle cx="12" cy="12" r="1"/>
+
+            </svg>
+
+            <span data-i18n="paranormal">Fenómenos Paranormales</span>
+
+        </a>
+
+
+        <!-- ========================================
+             SELECTOR DE IDIOMA
+        ======================================== -->
+
+        <div class="selector-idioma"
+             aria-label="Seleccionar idioma">
+
+            <button type="button"
+                    id="btn-es"
+                    class="activo"
+                    onclick="cambiarIdioma('es')"
+                    aria-label="Español"
+                    aria-pressed="true">
+
+                ES
+
+            </button>
+
+
+            <button type="button"
+                    id="btn-en"
+                    onclick="cambiarIdioma('en')"
+                    aria-label="English"
+                    aria-pressed="false">
+
+                EN
+
+            </button>
+
+        </div>
+
+    </nav>
+
+
+
+    <!-- ========================================
+         CONTENIDO PRINCIPAL
+    ======================================== -->
+
+    <main>
+
+
+        <!-- ========================================
+             SECCION DE INICIO
+        ======================================== -->
+
+        <section class="inicio">
+
+            <img
+                src="img/logo_5.svg"
+                alt="Logo de Archivos Misteriosos"
+                class="logo-principal"
+            >
+
+            <h1>ARCHIVOS MISTERIOSOS</h1>
+
+            <p data-i18n="descripcionInicio">
+
+                ¡Explora los misterios del Atlántico! Haz clic en los íconos del mapa y descubre lugares enigmáticos, relatos sorprendentes, leyendas y experiencias que forman parte del patrimonio misterioso del departamento.
+
+            </p>
+
+        </section>
+
+
+
+        <!-- ========================================
+             SECCION DEL MAPA
+        ======================================== -->
+
+        <section class="mapa-section">
+
+            <!--h2 data-i18n="tituloMapa">
+
+                EXPLORA EL ATLÁNTICO
+
+            </h2>
+
+
+            <p data-i18n="descripcionMapa">
+
+                ¡Explora los misterios del Atlántico! Haz clic en los íconos del mapa y descubre lugares enigmáticos, relatos sorprendentes, leyendas y experiencias que forman parte del patrimonio misterioso del departamento.
+
+            </p-->
+
+
+            <!-- CONTENEDOR DEL MAPA -->
+
+            <div class="mapa-container">
+
+                <div id="mapa"
+                     role="application"
+                     aria-label="Mapa interactivo de lugares misteriosos del Atlántico">
+
+                </div>
+
+            </div>
+
+
+            <!-- CREDITOS DEL MAPA -->
+
+            <p class="mapa-creditos"
+               data-i18n="creditosMapa">
+
+                Mapa: CARTO | Datos: OpenStreetMap
+
+            </p>
+
+        </section>
+
+    </main>
+
+
+
+    <!-- ========================================
+         JAVASCRIPT Y MAPLIBRE
+    ======================================== -->
+
+
+    <!-- BIBLIOTECA MAPLIBRE -->
+
+    <script src="https://unpkg.com/maplibre-gl@5/dist/maplibre-gl.js"></script>
+
+
+    <!-- JAVASCRIPT GENERAL DEL SITIO -->
+
+    <script src="script.js"></script>
+
+
+</body>
+
+</html>
